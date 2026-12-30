@@ -108,8 +108,8 @@
                 </li>
                 <li>
                     <div>
-                        <h2>South Dining Hall Menu Notifier</h2>
-                        <p>A service running in Docker on my homelab that sends me a daily push notification with the lunch and dinner menus at Notre Dame's South Dining Hall. It filters out the options that are always available and shows only the rotating items, with the stations to include chosen by analyzing the menu's history.</p>
+                        <h2><a href="https://sdh.willcarterv.com">South Dining Hall Menu Notifier</a></h2>
+                        <p>A Python service running in Docker on my homelab that publishes the lunch and dinner menus at Notre Dame's South Dining Hall. It pulls menus from the Nutrislice API, filters out the stations and dishes that are always available using a configurable list, and generates a mobile-friendly web page of the upcoming meals, along with a JSON endpoint that feeds an iPhone widget. Nginx serves both through a Cloudflare Tunnel, making the service public without opening any ports for it.</p>
                     </div>
                 </li>
                 <li>
