@@ -20,7 +20,7 @@
         })();
     </script>
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
-    <link rel="stylesheet" href="styles.css?v=f438d5e8">
+    <link rel="stylesheet" href="styles.css?v=c14f1f13">
 </head>
 <body class="simple-home">
     <a class="home-skip-link" href="#main-content">Skip to content</a>
@@ -42,7 +42,6 @@
 
     <main class="reading-column home-content" id="main-content">
         <section class="content-module content-module--intro" aria-labelledby="page-title">
-            <p class="home-kicker">PERSONAL WEBSITE <span aria-hidden="true">/</span> NOTRE DAME</p>
             <h1 id="page-title">Will Carter</h1>
             <div class="home-about-layout">
                 <div class="home-about-copy">
@@ -65,54 +64,64 @@
                     <div>
                         <h2><a href="https://github.com/WillCarter5/Pathfinder">Notre Dame Campus Pathfinder</a></h2>
                         <p>Command line tool for calculating the shortest path between two points on the Notre Dame campus.</p>
-                        <span class="home-project-type">Command line</span>
                     </div>
                 </li>
                 <li>
                     <div>
                         <h2>Personal Google Home Page</h2>
                         <p>Personal browser home page built using React. Features dozens of information widgets, including a weather module, a random Bible quote generator, and a NASA Astronomy Picture of the Day display, among other things.</p>
-                        <span class="home-project-type">React · JavaScript · Node.js · Express · Full-stack Development</span>
                     </div>
                 </li>
                 <li>
                     <div>
                         <h2>WorNDly</h2>
                         <p>Developed and deployed WorNDly, a full-stack word-guessing game using Python, Django, SQLite, and JavaScript, for CSE 30332 Programming Paradigms. Implemented user authentication, multilingual gameplay, input validation, persistent game history, player statistics, and REST API integration for virtual currency transactions. Collaborated through GitHub with version control and documented team contributions throughout development.</p>
-                        <span class="home-project-type">Full-stack Development · Django · Python · Object Relational Mapping · SQLite · REST API · Agile Development</span>
                     </div>
                 </li>
                 <li>
                     <div>
                         <h2>Theory of Computing Projects</h2>
-                        <ol>
+                        <ul>
                             <li><p>Designed an efficient NFA simulation engine to process input strings without full DFA conversion or exponential backtracking.</p></li>
                             <li><p>Developed a high-performance regular expression matching engine (similar to Unix grep) that parses regular expressions, converts them into Non-Deterministic Finite Automata (NFAs), and executes linear-time string matching.</p></li>
                             <li><p>Built a Unix sed-style stream editor and demonstrated its Turing-completeness by compiling Turing machine specifications into executable sed scripts.</p></li>
                             <li><p>Extended a custom regular expression engine to support backreferences—pushing its matching capabilities beyond context-free languages—and proved the problem's NP-completeness by implementing a SAT solver via polynomial-time reduction.</p></li>
-                        </ol>
-                        <span class="home-project-type">Python · Bash · Makefile · Theory of Computing</span>
+                        </ul>
                     </div>
                 </li>
                 <li>
                     <div>
-                        <h2>pqsh (Process Queue Shell):</h2>
-                        <p>A low-level C99 shell that manages and schedules background jobs across multiple CPU cores using preemptive Round-Robin and FIFO policies.</p>
-                        <span class="home-project-type">Operating Systems · C · Linux · Makefile</span>
+                        <h2>Operating Systems Principles Projects</h2>
+                        <ul>
+                            <li><p><strong>pqsh (Process Queue Shell):</strong> Built a shell that works as a multi-core process queue, scheduling user-submitted jobs as separate processes across a configurable number of CPU cores with FIFO or preemptive Round Robin policies, and reporting turnaround and response-time metrics.</p></li>
+                            <li><p><strong>SMQ (Simple Message Queue):</strong> Built a client library for a publish/subscribe message queue using POSIX threads, network sockets, and concurrent data structures, communicating with the server through a RESTful HTTP API (subscribe, unsubscribe, publish, and blocking retrieve), and used it to build a chat application.</p></li>
+                            <li><p><strong>Heap Management:</strong> Implemented my own malloc, free, calloc, and realloc, with word-aligned allocations, First, Best, and Worst Fit search strategies, a sorted free list with block splitting and merging, heap shrinking, and counters that report internal and external fragmentation.</p></li>
+                            <li><p><strong>SimpleFS (Simple File System):</strong> Built a simplified Unix-style file system and the disk emulator beneath it, organizing a 4 KB-block disk image into a superblock, an inode table, and data and indirect pointer blocks, and supporting formatting, mounting, and creating, removing, reading, and writing files.</p></li>
+                        </ul>
                     </div>
                 </li>
                 <li>
                     <div>
                         <h2><a href="https://github.com/WillCarter5/personal-site">Personal Portfolio Website</a></h2>
                         <p>Initially created for a Programming Paradigms homework assignment, I decided to grow this website into something much larger, to accomplish my long-time goal of having a personal website.</p>
-                        <span class="home-project-type">HTML · CSS · JavaScript · Bootstrap</span>
+                    </div>
+                </li>
+                <li>
+                    <div>
+                        <h2>South Dining Hall Menu Notifier</h2>
+                        <p>A service running in Docker on my homelab that sends me a daily push notification with the lunch and dinner menus at Notre Dame's South Dining Hall. It filters out the options that are always available and shows only the rotating items, with the stations to include chosen by analyzing the menu's history.</p>
+                    </div>
+                </li>
+                <li>
+                    <div>
+                        <h2>Dotfiles</h2>
+                        <p>A single repository that keeps my shell, editor, terminal multiplexer, and prompt configurations in sync across my macOS and Linux machines. Configs are linked into place with GNU Stow, and an install script sets up each machine from a per-machine profile, previews its changes with a dry run, and backs up existing files instead of deleting them. A small <code>dot</code> command-line tool checks status, commits and syncs changes between machines, and adopts new configs into the repository.</p>
                     </div>
                 </li>
                 <li>
                     <div>
                         <h2>Digital Integrated Circuits Course Projects</h2>
                         <p>Worked on digital IC design and verification across the full ASIC design flow, including standard-cell design and physical implementation using Cadence Virtuoso, Layout GXL, Genus, and Innovus. Designed and verified standard cells in 0.5µm technology with successful DRC/LVS and parasitic extraction, while also synthesizing and implementing an 8-bit MIPS processor. Currently developing a SystemVerilog processor for TSMC 180nm synthesis with ATPG, timing/signoff verification, and power analysis using Cadence Flowkit, Modus, Tempus, and Voltus.</p>
-                        <span class="home-project-type">Digital Logic Design · Cadence Virtuoso · VLSI · SystemVerilog</span>
                     </div>
                 </li>
             </ol>
